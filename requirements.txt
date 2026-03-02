@@ -1,0 +1,16 @@
+# CrewAI Multi-Agent System Dependencies
+# ========================================
+
+# Core framework
+crewai>=0.28.0
+
+# LLM Providers
+langchain-openai>=0.1.0
+langchain-anthropic>=0.1.0
+langchain-google-genai>=1.0.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Additional utilities
+pydantic>=2.0.0
